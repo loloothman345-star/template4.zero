@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Files</title>
+    <link rel="stylesheet" href="css/framework.css"/>
+    <link rel="stylesheet" href="css/master.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/normalize.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
+    <!--font awesome library-->
+</head>
+<body>
+    <div class="page d-flex ">
+        <div class="sidebar p-20 bg-white p-relative ">
+            <h3 class="fs-14 mt-0 p-relative text-c">Elzero</h3>
+            <ul>
+                <li>
+                    <a class=" c-black p-10 rad-6 d-flex align-center fs-14" href="index.html">
+                        <i class="fa-regular fa-chart-bar fa-fw"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a class=" d-flex align-center fs-14 c-black rad-6 p-10" href="settings.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a class=" d-flex align-center fs-14 c-black rad-6 p-10" href="profile.html">
+                        <i class="fa-regular fa-user fa-fw"></i>
+                        <span>Profile</span>
+                     </a>
+                </li>
+                <li>
+                     <a class=" d-flex align-center fs-14 c-black rad-6 p-10" href="projects.html">
+                        <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span>Projects</span>
+                     </a>
+                </li>
+                <li>
+                    <a class=" d-flex align-center fs-14 c-black rad-6 p-10" href="courses.html">
+                        <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                        <span>Courses</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="friends.html">
+                        <i class="fa-regular fa-circle-user fa-fw"></i>
+                        <span>Friends</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="files.html">
+                        <i class="fa-regular fa-file fa-fw"></i>
+                        <span>Files</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="plans.html">
+                        <i class="fa-regular fa-credit-card fa-fw"></i>
+                        <span>Plans</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="content w-full">
+            <div class="head flex-between bg-white p-15">
+                <div class="search p-relative">
+                    <input type="search" placeholder="Type a keyword"/>
+                </div>
+                <div class="icons d-flex align-center">
+                    <span class="notification p-relative">
+                        <i class="fa-regular fa-bell"></i>
+                    </span>
+                    <div class="img">
+                        <img src="avatar.png"/>
+                    </div>
+                </div>
+            </div>
+            <h1 class="p-relative">Files</h1>
+            <div class="files-page d-flex m-20 gap-20 p-relative">
+                <div class="file-stats bg-white rad-10 p-20 txt-c-mobile">
+                    <h2 class="mt-0 mb-15">File Statistics</h2>
+                    <div class="box p-10 mb-10 border-eee center-flex">
+                        <i class="fa-regular fa-file-pdf fa-lg center-flex blue c-blue icon "></i>
+                        <div class="info">
+                            <span >PDF files</span>
+                            <span class="d-block c-grey mt-5">130</span>
+                        </div>
+                        <div class="size">
+                            <span class="c-grey">6.5GB</span>
+                        </div>
+                    </div>
+                    <div class="box p-10 mb-10 border-eee center-flex">
+                        <i class="fa-regular fa-file-pdf fa-lg center-flex green c-green icon "></i>
+                        <div class="info">
+                            <span >Images</span>
+                            <span class="d-block c-grey mt-5">115</span>
+                        </div>
+                        <div class="size">
+                            <span class="c-grey">3.2GB</span>
+                        </div>
+                    </div>
+                    <div class="box p-10 mb-10 border-eee center-flex">
+                        <i class="fa-regular fa-file-pdf fa-lg center-flex orange c-orange icon "></i>
+                        <div class="info">
+                            <span >Word files</span>
+                            <span class="d-block c-grey mt-5">110 Files</span>
+                        </div>
+                        <div class="size">
+                            <span class="c-grey">3.2GB</span>
+                        </div>
+                    </div>
+                    <div class="box p-10 mb-10 border-eee center-flex">
+                        <i class="fa-regular fa-file-pdf fa-lg center-flex red c-red icon "></i>
+                        <div class="info">
+                            <span >CSV files</span>
+                            <span class="d-block c-grey mt-5">99 Files</span>
+                        </div>
+                        <div class="size">
+                            <span class="c-grey">2.9GB</span>
+                        </div>
+                    </div>
+                    <a href="#" class="upload btn-shape bg-blue c-white d-block">
+                        <i class="fa-solid fa-angles-up mr-10 icon"></i>
+                        Upload
+                    </a>                   
+                </div>
+                <div class="files-content d-grid gap-20">
+                    <!-- File 1 -->
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="pdf.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <!-- File 2 -->
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="txt.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-text-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="zip.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-zip-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="psd.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-psd-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="sql.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-sql-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="png.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-png-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="psd.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-psd-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="txt.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-text-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="zip.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-zip-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="pdf.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="psd.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-psd-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="zip.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-zip-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="pdf.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="txt.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-text-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="pdf.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="psd.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-psd-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="png.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-png-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="txt.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-text-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="pdf.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="zip.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-zip-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="sql.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-sql-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="psd.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-psd-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="pdf.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey p-absolute"></i>
+                        <div class="icon text-c">
+                            <img decoding="async" class="mt-15 mb-15" src="png.svg" alt="" />
+                        </div>
+                        <div class="text-c mb-10 fs-14">my-png-file</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                </div>    
+            </div>
+        </div>
+    </div>
+</body>
+</html>
